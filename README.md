@@ -6,11 +6,10 @@
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/capsule-tahawu-initiative)
-[![Instagram](https://img.shields.io/badge/-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/capsuletahawul)
-[![TikTok](https://img.shields.io/badge/-TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@capsuletahawul)
-[![X](https://img.shields.io/badge/-X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/capsuletahawul)
-
+[<img src="https://img.icons8.com/?size=100&id=kBCrQMzpQDLQ&format=png&color=000000" height="62" alt="LinkedIn"/>](https://www.linkedin.com/company/capsule-tahawu-initiative)
+[<img src="https://img.icons8.com/?size=100&id=nj0Uj45LGUYh&format=png&color=000000" height="62" alt="Instagram"/>](https://www.instagram.com/capsuletahawul)
+[<img src="https://img.icons8.com/color/100/twitterx--v1.png" height="62" alt="X"/>](https://x.com/capsuletahawul)
+[<img src="https://img.icons8.com/?size=100&id=118640&format=png&color=000000" height="62" alt="TikTok"/>](https://www.tiktok.com/@capsuletahawul)
 </div>
 
 ---
